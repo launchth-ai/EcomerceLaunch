@@ -1,0 +1,6 @@
+VERSIÓN SIMPLE
+
+- index.html ahora es la portada simplificada (una sola página, sin carrusel ni configurador).
+- index-completo.html es la versión anterior completa, por si querés recuperarla.
+- demo.html y las tiendas de ejemplo siguen funcionando igual (se llega desde "Ver una tienda de ejemplo").
+- Para publicar: copiá todo el contenido a la raíz del repositorio, manteniendo la carpeta assets.
